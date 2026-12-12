@@ -1,0 +1,286 @@
+{
+  "cover": {
+    "primary": {
+      "variants": {
+        "original": "/images/01-cover/cover-01.webp",
+        "desktop": "/images/01-cover/cover-01.webp",
+        "mobile": "/images/01-cover/cover-01.webp",
+        "thumbnail": "/images/01-cover/cover-01.webp"
+      },
+      "metadata": {
+        "title": "Issue Cover Main",
+        "aspect": "auto",
+        "tags": []
+      },
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "src": "/images/cover/574f30bf-63fc-4172-a20f-2a8c69e67cca.png"
+    },
+    "secondary": {
+      "src": "/images/cover/1c985037-f051-4207-8ce9-7ecd3c2805ba.png",
+      "variants": {
+        "original": "/images/01-cover/cover-02.webp",
+        "desktop": "/images/01-cover/cover-02.webp",
+        "mobile": "/images/01-cover/cover-02.webp",
+        "thumbnail": "/images/01-cover/cover-02.webp"
+      },
+      "metadata": {
+        "title": "Issue Cover Secondary",
+        "aspect": "auto",
+        "tags": []
+      },
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    "tertiary": {
+      "src": "/images/01-cover/cover-03.webp",
+      "variants": {
+        "original": "/images/01-cover/cover-03.webp",
+        "desktop": "/images/01-cover/cover-03.webp",
+        "mobile": "/images/01-cover/cover-03.webp",
+        "thumbnail": "/images/01-cover/cover-03.webp"
+      },
+      "metadata": {
+        "title": "Issue Cover Tertiary",
+        "aspect": "auto",
+        "tags": []
+      },
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    "ghostSettings": {
+      "opacity": 5,
+      "blur": 7,
+      "scale": 97,
+      "x": 30,
+      "y": 50
+    }
+  },
+  "traits": {
+    "trait_001": {
+      "id": "trait_001",
+      "title": "Playful",
+      "description": "There is a lightness to her that is impossible to ignore. She finds joy in the smallest things — a silly face, an inside joke, the sound of her own laughter echoing in a quiet room. Her playfulness is not childish; it is a deliberate choice to live with wonder.",
+      "quote": "She doesn't just enjoy life. She dances with it.",
+      "images": [
+        "/images/beautiful-chaos/img-20250929-wa0180.jpg",
+        "/images/beautiful-chaos/img_20250611_173426_178.jpg"
+      ],
+      "accentColor": "#D9C6A5",
+      "importance": 10
+    },
+    "trait_002": {
+      "id": "trait_002",
+      "title": "Devoted",
+      "description": "When she loves, she loves with her whole heart. There is no half-measure to her devotion — whether to a person, a passion, or a promise. Those who earn her loyalty find it unwavering, steadfast, and quietly extraordinary.",
+      "quote": "She shows up. Always.",
+      "images": [
+        "/images/beautiful-chaos/img_20250611_173427_437.jpg",
+        "/images/beautiful-chaos/img_20251008_234247_068.jpg"
+      ],
+      "accentColor": "#D9C6A5",
+      "importance": 9
+    },
+    "trait_003": {
+      "id": "trait_003",
+      "title": "Warm",
+      "description": "She has a gift for making people feel seen. A room changes when she walks in — not because she demands attention, but because she gives it so generously. Her warmth is a fire that invites rather than burns.",
+      "quote": "To know her is to feel at home.",
+      "images": [
+        "/images/beautiful-chaos/img_20260114_013154.jpg",
+        "/images/beautiful-chaos/img_20260114_013744.jpg"
+      ],
+      "accentColor": "#D9C6A5",
+      "importance": 8
+    },
+    "trait_004": {
+      "id": "trait_004",
+      "title": "Protective",
+      "description": "She keeps her people close and stands between them and anything that would harm them. Her protection is quiet — you may not notice it until the storm passes and you realize she was your shelter all along.",
+      "quote": "She is the first to fight for the people she loves.",
+      "images": [],
+      "accentColor": "#D9C6A5",
+      "importance": 7
+    },
+    "trait_005": {
+      "id": "trait_005",
+      "title": "Emotionally Aware",
+      "description": "She reads a room like a poem — noticing what is unsaid, feeling what is unspoken. This emotional intelligence is both a gift and a weight she carries with remarkable grace.",
+      "quote": "She knows before you tell her.",
+      "images": [],
+      "accentColor": "#D9C6A5",
+      "importance": 6
+    },
+    "trait_006": {
+      "id": "trait_006",
+      "title": "Stubborn",
+      "description": "She knows what she believes and she holds onto it. This stubbornness is the same force that keeps her going when others would have stopped. It is the shadow of her strength, and it is hers.",
+      "quote": "She bends. But she does not break.",
+      "images": [],
+      "accentColor": "#D9C6A5",
+      "importance": 5
+    },
+    "trait_007": {
+      "id": "trait_007",
+      "title": "Strong-Soft",
+      "description": "She is the beautiful contradiction — strong enough to carry the weight of the world, soft enough to cry over a sunset. She does not see these as opposites. To her, they are the same thing.",
+      "quote": "Her softness is her greatest strength.",
+      "images": [
+        "/images/beautiful-chaos/img-20260129-wa0039.jpg",
+        "/images/beautiful-chaos/img_20260130_231520.jpg"
+      ],
+      "accentColor": "#D9C6A5",
+      "importance": 4
+    }
+  },
+  "memories": {
+    "memory-01": {
+      "id": "memory-01",
+      "title": "Late Night Calls",
+      "description": "Talking until the sun came up about everything and nothing.",
+      "relatedTraits": [
+        "playful"
+      ],
+      "relatedImages": [],
+      "relatedQuotes": []
+    }
+  },
+  "moments": {
+    "moment_001": {
+      "id": "moment_001",
+      "title": "The Very Beginning",
+      "date": "2010-06-01",
+      "location": "Home",
+      "description": "Every story has a starting point. This was hers — a moment so simple it almost went unnoticed, and so precious it has never been forgotten.",
+      "images": []
+    },
+    "moment_002": {
+      "id": "moment_002",
+      "title": "When She Found Her Voice",
+      "date": "2016-03-15",
+      "location": "School",
+      "description": "There are moments that define us quietly — a classroom, a raised hand, the first time you realise that what you say matters. This was one of those moments.",
+      "images": []
+    },
+    "moment_003": {
+      "id": "moment_003",
+      "title": "The People She Chose",
+      "date": "2019-12-31",
+      "location": "Together",
+      "description": "Family is not always where you start. Sometimes it is who you find along the way. This chapter of her story is about the people who chose her back.",
+      "images": []
+    },
+    "moment_004": {
+      "id": "moment_004",
+      "title": "Learning to Let Go",
+      "date": "2022-08-10",
+      "location": "Growing Up",
+      "description": "Some moments teach you that growth is not always comfortable, and that the best version of yourself is always on the other side of something hard.",
+      "images": []
+    },
+    "moment_005": {
+      "id": "moment_005",
+      "title": "This Very Moment",
+      "date": "2026-06-17",
+      "location": "Seventeen",
+      "description": "Seventeen years. Every single one of them building toward this — the person she is today, the person she is still becoming.",
+      "images": []
+    }
+  },
+  "quotes": {
+    "prologue": "This is not a gallery. It is a collection of memories, people, stories and moments.",
+    "herWorld": "A collection of ordinary moments that somehow became unforgettable.",
+    "peopleSheLoves": "The ones who were there before the memories were made.",
+    "epilogue": "Some stories never end.\n\nThey simply become part of us."
+  },
+  "layout": {
+    "presets": {
+      "prologue": "magazine",
+      "family": "masonry",
+      "friends": "polaroid",
+      "dreams": "hero-stack"
+    },
+    "galleryPreset": "filmstrip"
+  },
+  "effects": {
+    "butterflies": 4,
+    "fireflies": 20,
+    "fogOpacity": 15,
+    "dustParticles": 13
+  },
+  "chapters": [
+    {
+      "id": "prologue",
+      "title": "Prologue",
+      "subtitle": "Every story begins somewhere",
+      "folder": "/images/02-prologue"
+    },
+    {
+      "id": "who-is-avishikta",
+      "title": "Who Is Avishikta",
+      "subtitle": "A character study",
+      "folder": "/images/03-who-is-avishikta"
+    },
+    {
+      "id": "beautiful-chaos",
+      "title": "Beautiful Chaos",
+      "subtitle": "Playful, stubborn, caring, emotional",
+      "folder": "/images/04-beautiful-chaos"
+    },
+    {
+      "id": "her-world",
+      "title": "Her World",
+      "subtitle": "A collection of ordinary moments that somehow became unforgettable",
+      "folder": "/images/05-her-world"
+    },
+    {
+      "id": "the-people-she-loves",
+      "title": "The People She Loves",
+      "subtitle": "Her foundation",
+      "folder": ""
+    },
+    {
+      "id": "family",
+      "title": "Family",
+      "subtitle": "Where life begins and love never ends",
+      "folder": "/images/06-family"
+    },
+    {
+      "id": "friends",
+      "title": "Friends",
+      "subtitle": "The family we choose",
+      "folder": "/images/07-friends"
+    },
+    {
+      "id": "moments",
+      "title": "Moments",
+      "subtitle": "Frozen in time",
+      "folder": "/images/08-moments"
+    },
+    {
+      "id": "dreams",
+      "title": "Dreams",
+      "subtitle": "Looking toward the horizon",
+      "folder": "/images/09-dreams"
+    },
+    {
+      "id": "seventeen",
+      "title": "Seventeen",
+      "subtitle": "A milestone",
+      "folder": "/images/10-seventeen"
+    },
+    {
+      "id": "letter",
+      "title": "Letter",
+      "subtitle": "A message for today, and tomorrow",
+      "folder": "/images/11-letter"
+    }
+  ],
+  "galleries": {}
+}

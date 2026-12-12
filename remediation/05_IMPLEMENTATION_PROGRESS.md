@@ -1,0 +1,15 @@
+# 05 — Implementation Progress Tracker
+
+| Phase | Name | Status | Notes |
+|---|---|---|---|
+| **Phase 0** | Project Preservation & Baseline | **COMPLETE** | Git baseline inspected; `docs/remediation/` created; `draft.json` backed up. |
+| **Phase 1** | Critical Stabilization (P0) | **COMPLETE (Static/Tooling)** | Manifest `imageSizeFromFile` (0 bad dims), `thePeopleSheLoves`, Canvas pools & clear, `SectionObserver`, Lenis RAF cleanup, `tsc` & `lint` pass (`exit 0`). Runtime browser check still pending Chrome debugging. |
+| **Phase 2** | Media & Asset Integrity | **COMPLETE** | `media-manifest.json` regenerated with 257 case-exact real assets; `useMediaStore` static CDN fallback; full asset/duplicate/optimization mapping in `06_ASSET_MAPPING.md` (originals preserved). |
+| **Phase 3** | Architecture & Data Integrity | **COMPLETE** | Unified content/media ownership (`07_ARCHITECTURE_DATA_CONTRACT.md`), separated `draft.json`/`published.json`, added `/content/draft.json` static fallback, fixed `memory-01` → `trait_001` & CMS `quotes`/`chapters` propagation. |
+| **Phase 4** | Story Studio Restoration | **COMPLETE (Static/API)** | Fixed Cover bindings, `ghostSettings.scale`, `cover.mode` persistence, `CropModal` zoom + `CoverEditor` focal picker, `EditableFrame` in `CharacterTraits`, `MediaLibrary` upload UI + `usedUrls`, `PublishTab` snapshots + error handling, `BlueprintOverlay`, `CommandPalette`. (`DEC-001` cloud DB option still pending user choice). |
+| **Phase 5** | Security & API Reliability | **COMPLETE (Verified via unit/HTTP next)** | `authorizeCmsMutation` fail-closed prod auth & 501 serverless guard, `snapshots/[id]` path traversal protection, `/api/upload` 20 MB cap + magic-byte checks, sanitized prod error messages. |
+| **Phase 6** | Public Experience & Editorial | **COMPLETE (Static/Code)** | Partitioned `Prologue`/`Who Is Avishikta` portraits, dedicated `Dreams` hero, sequential `Chapter 10` Letter, removed `CHAPTER_PLACEHOLDER`, added `epilogue` TOC, fixed UTC timeline date. |
+| **Phase 7** | Animation & Interaction | **COMPLETE (Static/Code)** | Grain overflow tile + `animate-breathe`, nav indicator CSS transition, removed duplicate `PolaroidFrame` rotate, `<MotionConfig reducedMotion="user">` + JS reduced-motion guards. |
+| **Phase 8** | Responsive UI & Accessibility | **COMPLETE (Static/Code)** | `StoryStudio` mobile width, Blueprint/TOC z-index & visibility, semantic `<button>` CTAs, `<nav aria-label>`. Live browser viewport audit still blocked (`chrome_devtools`). |
+| **Phase 9** | Automated Testing & QA | **COMPLETE (14/14 PASS)** | Built dependency-free `node:test` suite (`tests/*.test.mjs`) covering manifest/media integrity, orientation rules, auth guards, path traversal, upload magic-bytes, and HTTP endpoints. |
+| **Phase 10** | Production Readiness | **CONDITIONALLY READY (Build/Browser Blocked)** | `tsc` (`exit 0`), `lint` (`exit 0`), `npm test` (`14/14`) pass. `next build` blocked by offline Google Fonts fetch; live browser QA blocked (`DevToolsActivePort` missing); `DEC-001` pending user choice. |
